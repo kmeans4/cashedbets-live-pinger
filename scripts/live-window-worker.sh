@@ -150,7 +150,7 @@ while true; do
     if (( now < circuit_open_until )); then
       echo "live ingestion circuit open until ${circuit_open_until}; skipping provider work this tick"
     else
-      if live_ingestion_request "${CRON_SECRET:-}" "https://cashedbets-v2.vercel.app/api/cron/tank01/live" "$ingestion_response_file"; then
+      if live_ingestion_request "${LIVE_INGEST_SECRET:-${CRON_SECRET:-}}" "https://cashedbets-v2.vercel.app/api/cron/tank01/live" "$ingestion_response_file"; then
         live_ingestion_ok=true
         consecutive_failures=0
       else

@@ -27,6 +27,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
       - name: Run resilient game-window worker
         env:
+          LIVE_INGEST_SECRET: ${{ secrets.LIVE_INGEST_SECRET }}
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
           FANTASY_REFRESH_SECRET: ${{ secrets.FANTASY_REFRESH_SECRET }}
           HQ_AUTOMATION_SECRET: ${{ secrets.HQ_AUTOMATION_SECRET }}
