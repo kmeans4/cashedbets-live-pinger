@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "generatedAt": "2026-08-18T16:37:28.148Z",
+  "generatedAt": "2026-12-26T06:56:51.688Z",
   "leadSeconds": 900,
   "tailSeconds": 21600,
-  "gameDays": 67,
+  "gameDays": 69,
   "windows": [
     {
       "date": "2026-08-06",
@@ -440,8 +440,15 @@
       "fantasyEligible": true
     },
     {
+      "date": "2026-12-26",
+      "games": 2,
+      "start": 1798319700,
+      "end": 1798354800,
+      "fantasyEligible": true
+    },
+    {
       "date": "2026-12-27",
-      "games": 7,
+      "games": 9,
       "start": 1798393500,
       "end": 1798442400,
       "fantasyEligible": true
@@ -461,8 +468,15 @@
       "fantasyEligible": true
     },
     {
+      "date": "2027-01-02",
+      "games": 2,
+      "start": 1798924500,
+      "end": 1798959600,
+      "fantasyEligible": true
+    },
+    {
       "date": "2027-01-03",
-      "games": 10,
+      "games": 12,
       "start": 1798998300,
       "end": 1799047200,
       "fantasyEligible": true
